@@ -1,5 +1,8 @@
 packages: []
 
-# Security: minimatch < 11.0.1 is vulnerable to DoS (Expo tooling, transitive).
+# Security: patched versions of vulnerable transitive dependencies of the Expo tooling.
 overrides:
-  "minimatch@>=7.0.0 <11.0.1": ^11.0.1
+  "cross-spawn@>=7.0.0 <7.1.1": ^7.1.1
+  "minimatch@>=7.0.0 <11.0.10": ^11.0.10
+  "node-forge@<1.4.4": ^1.4.4
+  "terser@>=5.0.0 <5.51.3": ^5.51.3
